@@ -1,1 +1,11 @@
-Welcome to the Boggle-Solver wiki!
+Hello readers!
+
+This is my first attempt at a full program in Clojure.
+It's a simple boggle solver (that doesn't take into account the letter Qu from the real game)
+
+I would love to hear comments regarding how to make it more idiomatic.
+I'm sure it could be greatly improved.
+
+Additionally I'd like to hear comments on how to improve the speed.
+
+James
