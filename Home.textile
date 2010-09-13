@@ -14,7 +14,15 @@ I'd also like to hear comments on how to improve the speed.
 
 James
 
-h2. Some speed analysis....
+h2. Word list
+
+I found a nice public one "here":http://www.ibiblio.org/pub/linux/libs/yawl-0.3.2.tar.gz which should give better results than the usual unix ones which are for spell checking and therefore contain ancronyms etc.
+
+
+
+Note that in the performance tests below I didn't use this word list.
+
+h2. Performance analysis
 
 2.4 GHz Core 2 Duo running OSX 10.6.1
 Clojure 1.1.0-alpha-SNAPSHOT
