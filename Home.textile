@@ -3,7 +3,7 @@ Hello reader!
 This is my first attempt at a full program in Clojure.
 It's a simple "boggle":http://en.wikipedia.org/wiki/Boggle solver (that doesn't take into account the letter Qu from the real game)
 
-After so many years of programming in c++ it took me some time to get my head around approaching the problem in a functional way like this but I found it an excellent task to help me learn Clojure.
+After so many years of programming in c++ it took me some time to get my head around approaching the problem in a functional way like this but I found it an excellent exercise to help me learn Clojure.
 
 Most surprising was how simple such data structures such as tries can be represented in Clojure.
 
