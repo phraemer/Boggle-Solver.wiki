@@ -5,7 +5,7 @@ It's a simple "boggle":http://en.wikipedia.org/wiki/Boggle solver (that doesn't 
 
 After so many years of programming in c++ it took me some time to get my head around approaching the problem in a functional way like this but I found it an excellent exercise to help me learn Clojure.
 
-Most surprising was how simple such data structures such as tries can be represented in Clojure.
+Most surprising was how easily data structures such as tries can be represented in Clojure.
 
 I would love to hear comments regarding how to make it more idiomatic.
 I'm sure it could be greatly improved and it might make an interesting example for others learning the language to see different versions.
