@@ -23,35 +23,6 @@ Java HotSpot(TM) 64-Bit Server VM (build 14.1-b02-90, mixed mode)
 
 java -server 
 
-pre. boggle-solver=> (dotimes [_ 30] (time (get-words (shake-dice-tray) dict)))
-"Elapsed time: 51.981 msecs"
-"Elapsed time: 69.9 msecs"
-"Elapsed time: 104.462 msecs"
-"Elapsed time: 62.482 msecs"
-"Elapsed time: 24.02 msecs"
-"Elapsed time: 67.231 msecs"
-"Elapsed time: 30.938 msecs"
-"Elapsed time: 42.708 msecs"
-"Elapsed time: 45.332 msecs"
-"Elapsed time: 79.919 msecs"
-"Elapsed time: 44.312 msecs"
-"Elapsed time: 62.95 msecs"
-"Elapsed time: 54.942 msecs"
-"Elapsed time: 77.385 msecs"
-"Elapsed time: 25.05 msecs"
-"Elapsed time: 57.039 msecs"
-"Elapsed time: 116.065 msecs"
-"Elapsed time: 73.289 msecs"
-"Elapsed time: 44.57 msecs"
-"Elapsed time: 70.529 msecs"
-"Elapsed time: 21.313 msecs"
-"Elapsed time: 44.321 msecs"
-"Elapsed time: 27.917 msecs"
-"Elapsed time: 49.797 msecs"
-"Elapsed time: 31.172 msecs"
-"Elapsed time: 37.724 msecs"
-"Elapsed time: 66.645 msecs"
-"Elapsed time: 19.395 msecs"
-"Elapsed time: 52.3 msecs"
-"Elapsed time: 45.462 msecs"
-nil
+Profiled with a modified version of the standard time macro
+
+!http://github.com/phraemer/Boggle-Solver/blob/master/profiling/20091110/100_shakes.png!
