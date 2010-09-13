@@ -25,4 +25,4 @@ java -server
 
 Profiled with a modified version of the standard time macro
 
-!http://github.com/phraemer/Boggle-Solver/blob/master/profiling/20091110/100_shakes.png!
+!profiling/20091110/100_shakes.png!
