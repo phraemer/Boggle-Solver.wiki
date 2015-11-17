@@ -34,15 +34,15 @@ java -server
 Profiled with a modified version of the standard time macro
 
 100 shakes...
-!http://github.com/phraemer/Boggle-Solver/raw/master/profiling/20091110/100_shakes.png!
+!https://github.com/phraemer/Boggle-Solver/raw/master/profiling/20091110/100_shakes.png!
 
 It's quite clear to see the effects of JIT optimising the code and it getting cached by the cpu. 
 
 Here's for 1000 shakes...
-!http://github.com/phraemer/Boggle-Solver/raw/master/profiling/20091110/1000_shakes.png!
+!https://github.com/phraemer/Boggle-Solver/raw/master/profiling/20091110/1000_shakes.png!
 
 Now the average of about 50ms is clear and zooming in on the tail shows...
 
-!http://github.com/phraemer/Boggle-Solver/raw/master/profiling/20091110/1000_shakes_zoom.png!
+!https://github.com/phraemer/Boggle-Solver/raw/master/profiling/20091110/1000_shakes_zoom.png!
 
 The differences are because some boards will have lots more words on them than others leading to a big difference in the number of function calls.
